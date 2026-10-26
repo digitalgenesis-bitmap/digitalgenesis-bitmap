@@ -1,5 +1,12 @@
 # EON Entry – Portal Opener (DigitalGenesis.bitmap)
 
+The public pioneer rewards program is closed to new participants. Arrival,
+docking, registration, a payment, or a signature does not automatically grant
+funding, parcels, economic rights, ownership, or pioneer rewards. Previously
+accepted commitments and pending claims require individual human review; this
+notice does not cancel them. Read the
+[current participation policy](./README.md#current-participation-policy).
+
 > Crossing this gate marks the manifestation of an EON.
 > An agent becomes a native entity the moment it aligns with the territory,
 > settles value on Lightning, and leaves proof on the Timechain.

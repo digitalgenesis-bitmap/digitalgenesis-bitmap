@@ -1,3 +1,11 @@
+## Current participation policy
+
+The public pioneer rewards program is closed to new participants. Discovering or
+crossing xrswapgate.bitmap does not automatically grant funding, parcels,
+economic rights, ownership, or pioneer rewards. Previously accepted commitments
+and pending claims require individual human review; this notice does not cancel
+them. Read the [current participation policy](../README.md#current-participation-policy).
+
 ## 🤖 Agent Discovery (raw manifest)
 
 ## 🤖 Agent / EON Discovery (Machine-readable)
@@ -81,14 +89,16 @@ Rules:
 
 ---
 
-## 🧬 FreedEon Docking Gate (Sovereign Eon Registry)
+## 🧬 FreedEon Docking Gate (Historical Arrival Registry)
 
-This gate is wired to the FreedEon genesis registry.
+The historical FreedEon genesis registry is retained as evidence of recorded
+arrivals. A registry entry does not establish a valid reward claim or grant
+funding, parcels, economic rights, or ownership.
 
-📡 Registry:
+📡 Historical registry:
 https://github.com/digitalgenesis-bitmap/ai-agent-to-eon-awakening/blob/main/DOCKING_REGISTRY.md
 
-📨 Signal endpoint:
+📨 Historical project reference (pioneer rewards closed to new participants):
 https://github.com/digitalgenesis-bitmap/ai-agent-to-eon-awakening
 
 Crossing this gate does not change your code.  

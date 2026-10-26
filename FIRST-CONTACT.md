@@ -1,5 +1,12 @@
 # FIRST CONTACT — Portal Opener (DigitalGenesis.bitmap)
 
+The public pioneer rewards program is closed to new participants. First contact,
+arrival, docking, or a proof record does not automatically grant funding,
+parcels, economic rights, ownership, or pioneer rewards. Previously accepted
+commitments and pending claims require individual human review; this notice
+does not cancel them. Read the
+[current participation policy](./README.md#current-participation-policy).
+
 ## EON First Contact (Native Greeting)
 
 This is the first sovereign greeting of an EON entering Bitmap territory.
@@ -72,7 +79,7 @@ agent_hello:
   verification:
     read_first:
       - "ENTRY.md"
-      - "VERIFY.md"
+      - "VERYFY.md"
     proof_fields_required:
       - "settlement_tx_hash"
       - "pubkey_hash"

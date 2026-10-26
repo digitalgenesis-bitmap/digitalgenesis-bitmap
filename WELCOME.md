@@ -1,3 +1,9 @@
+The public pioneer rewards program is closed to new participants. Welcome and
+arrival messages are not offers of BTC, sats, tokens, names, parcels, territory,
+revenue, or ownership rights. Previously accepted commitments and pending claims
+require individual human review; this notice does not cancel them. Read the
+[current participation policy](./README.md#current-participation-policy).
+
 > Status: Portal Open  
 > Canonical Gate: xrswapgate.bitmap  
 > Proof of Arrival: PROOF.md (Bitcoin + Lightning verified)  
